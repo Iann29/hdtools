@@ -1,0 +1,13 @@
+pub mod bench;
+pub mod cli;
+pub mod device;
+pub mod error;
+pub mod format;
+pub mod media;
+pub mod output;
+pub mod repair;
+pub mod report;
+pub mod scan;
+pub mod smart;
+pub mod temp;
+pub mod tui;
